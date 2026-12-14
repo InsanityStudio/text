@@ -6,6 +6,7 @@
 <title>onlinetexteditor revived</title>
 <meta name="description" content="A simple online text editor to edit plain text.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='1' width='12' height='14' rx='1.5' fill='%23fff' stroke='%23000' stroke-width='1.2'/%3E%3Cline x1='4.5' y1='4.5' x2='11.5' y2='4.5' stroke='%23000'/%3E%3Cline x1='4.5' y1='7' x2='11.5' y2='7' stroke='%23000'/%3E%3Cline x1='4.5' y1='9.5' x2='9' y2='9.5' stroke='%23000'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.cdnfonts.com/css/tex-gyre-heros">
 <script>
 (function () {
   var r = document.documentElement, s = null;
@@ -41,7 +42,7 @@
 })();
 </script>
 <style>
-:root{--bg:#fff;--page-color:#000;--editor-bg:#eee8aa;--editor-border:1px dotted #000;--editor-border-bottom:0;--editor-color:#000;--bar-bg:#f7f7f7;--bar-border-top:1px solid #e3e3e3;--bar-color:#222;--bar-font:"Helvetica Neue",Helvetica,Arial,sans-serif;--bar-font-size:13.5px;--bar-padding:6px 12px;--bar-gap:6px;--btn-bg:#fff;--btn-border:1px solid #cfcfcf;--btn-color:#222;--btn-radius:6px;--btn-padding:5px 14px;--btn-hover-bg:#f0f0f0;--btn-hover-border:#b9b9b9;--link-color:#333;--link-hover-bg:#e9e9e9;--icon-radius:6px;--menu-bg:#fff;--menu-border:1px solid #dcdcdc;--menu-radius:8px;--menu-shadow:0 6px 16px rgba(0,0,0,.10);--menu-color:#333;--menu-hover-bg:#f0f0f0;--menu-item-padding:4px 8px;--menu-item-radius:5px;--credit-color:#8a8a8a;--focus:#7aa7ff}
+:root{--bg:#fff;--page-color:#000;--editor-bg:#eee8aa;--editor-border:1px dotted #000;--editor-border-bottom:0;--editor-color:#000;--bar-bg:#f7f7f7;--bar-border-top:1px solid #e3e3e3;--bar-color:#222;--bar-font:"Helvetica Neue","TeXGyreHeros","TeX Gyre Heros",Helvetica,Arial,sans-serif;--bar-font-size:13.5px;--bar-padding:6px 12px;--bar-gap:6px;--btn-bg:#fff;--btn-border:1px solid #cfcfcf;--btn-color:#222;--btn-radius:6px;--btn-padding:5px 14px;--btn-hover-bg:#f0f0f0;--btn-hover-border:#b9b9b9;--link-color:#333;--link-hover-bg:#e9e9e9;--icon-radius:6px;--menu-bg:#fff;--menu-border:1px solid #dcdcdc;--menu-radius:8px;--menu-shadow:0 6px 16px rgba(0,0,0,.10);--menu-color:#333;--menu-hover-bg:#f0f0f0;--menu-item-padding:4px 8px;--menu-item-radius:5px;--credit-color:#8a8a8a;--focus:#7aa7ff}
 /* Editor palettes */
 :root[data-editor=parchment]{--bg:#fff;--page-color:#000;--editor-bg:#eee8aa;--editor-border:1px dotted #000;--editor-border-bottom:0;--editor-color:#000}
 :root[data-editor=light]{--bg:#fff;--page-color:#000;--editor-bg:#fff;--editor-border:1px solid #cfcfcf;--editor-border-bottom:0;--editor-color:#000}
@@ -52,7 +53,7 @@
 :root[data-font=serif]{--editor-font:Georgia,"Times New Roman",Times,serif}
 :root[data-font=courier]{--editor-font:"Courier New",Courier,monospace}
 :root[data-font=consolas]{--editor-font:Consolas,"Lucida Console",Monaco,monospace}
-:root[data-font=helvetica]{--editor-font:"Helvetica Neue",Helvetica,Arial,sans-serif}
+:root[data-font=helvetica]{--editor-font:"Helvetica Neue","TeXGyreHeros","TeX Gyre Heros",Helvetica,Arial,sans-serif}
 :root[data-font=custom]{--editor-font:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
 /* Footer/menu palettes (parchment is a darker eee8aa with matching parchment menu) */
 :root[data-footer=parchment]{--bar-bg:#e2dc9c;--bar-border-top:1px solid #cfc87e;--bar-color:#222;--btn-bg:#f3edba;--btn-border:1px solid #c9c184;--btn-color:#222;--btn-hover-bg:#ece5a6;--btn-hover-border:#b3aa63;--link-color:#3b3421;--link-hover-bg:#d7d08c;--menu-bg:#e8e1a4;--menu-border:1px solid #bdb56f;--menu-color:#222;--menu-hover-bg:#ddd590;--credit-color:#6e6844;--focus:#b3aa63}
